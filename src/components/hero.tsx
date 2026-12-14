@@ -1,11 +1,11 @@
 const Hero = () => {
   return (
     <section className="max-w-screen-xl py-16 mx-auto">
-      <h1 className="mb-24 text-xl font-black text-center sm:text-3xl text-heading-primary">
+      <h1 className="mb-24 text-xl font-black text-center sm:text-3xl text-text-primary">
         [ZWE ZAR NI // SYSTEM V3.0]
       </h1>
       <div className="flex flex-col items-center justify-center">
-        <h2 className="text-xl font-medium text-heading-secondary">PERSONAL</h2>
+        <h2 className="text-xl font-medium text-text-secondary">PERSONAL</h2>
         <div className="relative flex w-full gap-4 p-3 mt-4 border rounded border-background-primary/70 hero-card md:max-w-screen-lg">
           <span className="absolute w-8 h-1 rounded-sm bg-background-primary/80 -top-4 left-40" />
           <span className="absolute w-8 h-1 rounded-sm bg-background-primary/80 -top-4 right-40" />
@@ -19,7 +19,7 @@ const Hero = () => {
             <h3 className="bg-background-primary p-1.5 font-bold text-xl text-heading-foreground mb-4">
               PERSONAL IDENTIFICATION
             </h3>
-            <p className="text-heading-primary border border-paragraph-primary p-1.5">
+            <p className="text-text-primary border border-heading-foreground p-1.5">
               FULL NAME: ZWE ZAR NI
               <br />
               SPECIALITY: SOFTWARE ENGINEER

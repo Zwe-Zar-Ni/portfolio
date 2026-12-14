@@ -37,7 +37,7 @@ const Projects = () => {
         <h3 className="text-xl sm:text-4xl font-medium text-heading-foreground corner-box py-1.5 px-4">
           WORK
         </h3>
-        <h2 className="p-1.5 sm:px-4 text-heading-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
+        <h2 className="p-1.5 sm:px-4 text-text-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
           PROJECT HIGHLIGHTS
         </h2>
         <div className="flex items-end gap-4">
@@ -56,17 +56,17 @@ const Projects = () => {
               <h3 className="px-4 py-1 text-xl font-bold text-white uppercase rounded-sm w-fit bg-background-primary">
                 {project.name}
               </h3>
-              <h4 className="mb-1 text-lg font-bold text-heading-secondary">
+              <h4 className="mb-1 text-lg font-bold text-text-primary">
                 {project.tagline}
               </h4>
-              <h4 className="mb-1 text-heading-secondary">
+              <h4 className="mb-1 text-text-secondary">
                 {project.description}
               </h4>
               <ul className="flex flex-wrap gap-2 mt-2">
                 {project.techstack.map((tech) => (
                   <li
                     key={tech}
-                    className="px-3 py-1 border rounded-full text-paragraph-primary border-background-primary/50"
+                    className="px-3 py-1 border rounded-full text-text-secondary border-background-primary/50"
                   >
                     {tech}
                   </li>
@@ -81,7 +81,7 @@ const Projects = () => {
                 <li key={feature}>
                   <p
                     key={i}
-                    className="font-sans font-medium text-paragraph-primary"
+                    className="font-sans font-medium text-text-secondary"
                     dangerouslySetInnerHTML={{ __html: feature }}
                   ></p>
                 </li>
@@ -93,7 +93,7 @@ const Projects = () => {
                 <li key={i}>
                   <p
                     key={i}
-                    className="font-sans font-medium text-paragraph-primary"
+                    className="font-sans font-medium text-text-secondary"
                     dangerouslySetInnerHTML={{ __html: highlight }}
                   ></p>
                 </li>

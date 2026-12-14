@@ -27,7 +27,7 @@ const Experiences = () => {
         <h3 className="text-xl sm:text-4xl font-medium text-heading-foreground corner-box py-1.5 px-4">
           EXPERIENCE
         </h3>
-        <h2 className="p-1.5 sm:px-4 text-heading-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
+        <h2 className="p-1.5 sm:px-4 text-text-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
           CAREER TRAJECTORY
         </h2>
         <div className="flex items-end gap-4">
@@ -46,12 +46,12 @@ const Experiences = () => {
               <h3 className="flex items-center h-12 px-4 text-xl font-bold text-white uppercase rounded-sm w-fit bg-background-primary">
                 {exp.title}
               </h3>
-              <p className="uppercase text-heading-secondary">[{exp.date}]</p>
+              <p className="uppercase text-text-secondary">[{exp.date}]</p>
             </div>
             <a
               target="_blank"
               href={exp.link}
-              className="mb-1 underline uppercase text-heading-primary"
+              className="mb-1 underline uppercase text-text-primary"
             >
               {exp.company}
             </a>
@@ -62,19 +62,19 @@ const Experiences = () => {
                       <a
                         target="_blank"
                         href={res.link}
-                        className="mb-1 text-lg font-bold text-heading-secondary"
+                        className="mb-1 text-lg font-bold text-text-primary"
                       >
                         {res.title}
                       </a>
                     ) : (
-                      <h3 className="mb-1 text-lg font-bold text-heading-secondary">
+                      <h3 className="mb-1 text-lg font-bold text-text-primary">
                         {res.title}
                       </h3>
                     )}
                     {res.points.map((point, j) => (
                       <p
                         key={j}
-                        className="font-sans font-medium text-heading-secondary"
+                        className="font-sans font-medium text-text-secondary"
                       >
                         · {point}
                       </p>

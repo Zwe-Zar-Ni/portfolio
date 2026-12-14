@@ -12,8 +12,8 @@ html {
 
 .pattern-background {
     background-image:
-        linear-gradient(to right, #0f181d90 1px, transparent 1px),
-        linear-gradient(to bottom, #0f181d90 1px, transparent 1px);
+        linear-gradient(to right, #1b2931a4 1px, transparent 1px),
+        linear-gradient(to bottom, #1b2931a4 1px, transparent 1px);
     background-size: 100px 100px;
 }
 
