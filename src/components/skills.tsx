@@ -23,7 +23,7 @@ const Skills = () => {
     <section className="max-w-screen-xl py-16 mx-auto">
       <SectionHeader heading="CORE COMPETENCIES" />
       <div className="flex items-center justify-center gap-8 sm:gap-16">
-        <h2 className="p-1.5 sm:px-4 text-heading-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
+        <h2 className="p-1.5 sm:px-4 text-text-primary sm:min-w-[480px] min-w-[240px] font-black text-xl sm:text-4xl border rounded-sm border-background-primary">
           CORE COMPETENCIES
         </h2>
         <h3 className="text-xl sm:text-4xl font-medium text-heading-foreground corner-box py-1.5 px-4">
@@ -57,12 +57,12 @@ const Skills = () => {
               <h3
                 className={`text-xl ${
                   index % 2 === 1 ? "text-end" : "text-start"
-                } font-bold uppercase text-heading-primary sm:text-2xl`}
+                } font-bold uppercase text-text-primary sm:text-2xl`}
               >
                 {skill.title}
               </h3>
               <p
-                className={`uppercase text-heading-secondary flex flex-col ${
+                className={`uppercase text-text-secondary flex flex-col ${
                   index % 2 === 1 ? "text-end" : "text-start"
                 }`}
               >
