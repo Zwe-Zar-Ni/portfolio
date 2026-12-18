@@ -5,7 +5,7 @@ const SectionHeader = ({ heading }: { heading: string }) => {
         <span className="w-3 h-3 border rounded-sm border-background-primary/80" />
         <span className="w-8 h-2 rounded-sm bg-background-primary/80" />
       </div>
-      <h1 className="text-xl font-bold text-center text-text-secondary">
+      <h1 className="text-xl font-bold text-center text-text-secondary/90">
         {heading}
       </h1>
       <div

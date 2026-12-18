@@ -4,8 +4,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        "text-primary": "#bec0c1",
-        "text-secondary": "#a4a6a8",
+        "text-primary": "#f2f2f2",
+        "text-secondary": "#d9d9d9",
         "heading-foreground": "#6A1D1F",
         "background-primary": "#E9454D"
       }
