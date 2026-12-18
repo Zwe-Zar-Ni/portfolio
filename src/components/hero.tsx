@@ -20,16 +20,25 @@ const Hero = () => {
               PERSONAL IDENTIFICATION
             </h3>
             <p className="text-text-primary border border-heading-foreground p-1.5">
-              FULL NAME: ZWE ZAR NI
+              <span className="text-text-secondary/80">FULL NAME:</span> ZWE ZAR
+              NI
               <br />
-              SPECIALITY: SOFTWARE ENGINEER
+              <span className="text-text-secondary/80">SPECIALITY:</span>{" "}
+              SOFTWARE ENGINEER
               <br />
-              LOCATION: YANGON, MYANMAR
+              <span className="text-text-secondary/80">LOCATION:</span> YANGON,
+              MYANMAR
               <br />
-              EXPERIENCE: 3 YEARS
+              <span className="text-text-secondary/80">EXPERIENCE:</span> 3
+              YEARS
               <br />
-              <a href="mailto:heinzwe2626@gmail.com" target="_blank">
-                CONTACT:{" "}
+              <a
+                href="mailto:heinzwe2626@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-text-primary"
+              >
+                <span className="text-text-secondary/80">CONTACT: </span>
                 <span className="underline">heinzwe2626@gmail.com</span>
               </a>
             </p>
